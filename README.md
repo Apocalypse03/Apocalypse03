@@ -8,17 +8,17 @@ I'm passionate about understanding the stories behind data, discovering patterns
 
 My interests lie at the intersection of Data Science, Business Intelligence, Statistics, and Machine Learning. I enjoy transforming raw data into meaningful insights and exploring how programming and analytical tools can solve real-world problems.
 
-🎓 Background & Experience
+#### 🎓 Background & Experience
 
-🎓 Master's Degree in Data Analytics for Business and Society – Ca' Foscari University of Venice (2026–2028).
+#### 🎓 Master's Degree in Data Analytics for Business and Society – Ca' Foscari University of Venice (2026–2028).
 
-🎓 Bachelor's Degree in Economics and Business Innovation – University of Verona (2021–2026).
+####🎓 Bachelor's Degree in Economics and Business Innovation – University of Verona (2021–2026).
 
-💼 Business Data Analyst Intern at iTrade Srl (April–July 2026).
+#### 💼 Business Data Analyst Intern at iTrade Srl (April–July 2026).
 
-📊 Bachelor's thesis focused on player behaviour analysis, working with a simulated dataset of approximately 10,000 observations using Python.
+#### 📊 Bachelor's thesis focused on player behaviour analysis, working with a simulated dataset of approximately 10,000 observations using Python.
 
-🛠️ Technical Skills & Tools
+###🛠️ Technical Skills & Tools
 
 Programming & Data Analysis
 
@@ -50,7 +50,7 @@ Jupyter Notebook
 
 Microsoft Office Suite
 
-📚 Currently Learning & Exploring
+### 📚 Currently Learning & Exploring
 
 Advanced data analysis and statistical methods
 
@@ -62,7 +62,7 @@ Data visualisation and business intelligence
 
 AI-powered analytical workflows and automation
 
-🚀 What You'll Find Here
+### 🚀 What You'll Find Here
 
 This GitHub profile is where I document my learning journey and share projects related to:
 
