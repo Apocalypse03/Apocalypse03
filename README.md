@@ -12,13 +12,13 @@ My interests lie at the intersection of Data Science, Business Intelligence, Sta
 
 #### 🎓 Master's Degree in Data Analytics for Business and Society – Ca' Foscari University of Venice (2026–2028).
 
-####🎓 Bachelor's Degree in Economics and Business Innovation – University of Verona (2021–2026).
+#### 🎓 Bachelor's Degree in Economics and Business Innovation – University of Verona (2021–2026).
 
 #### 💼 Business Data Analyst Intern at iTrade Srl (April–July 2026).
 
 #### 📊 Bachelor's thesis focused on player behaviour analysis, working with a simulated dataset of approximately 10,000 observations using Python.
 
-###🛠️ Technical Skills & Tools
+### 🛠️ Technical Skills & Tools
 
 Programming & Data Analysis
 
