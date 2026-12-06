@@ -1,4 +1,4 @@
-## Hi, I'm Daniele Canova 👋
+## Hi, I'm Dan
 
 Aspiring Data Scientist | Data Analytics | Python | R | SQL
 
